@@ -1,0 +1,16 @@
+[
+  {
+    "id": "alice.admin",
+    "mfa_enabled": true,
+    "privileged_no_mfa": false,
+    "mfa_method": "webauthn",
+    "console_without_mfa": false
+  },
+  {
+    "id": "bob.legacy",
+    "mfa_enabled": false,
+    "privileged_no_mfa": true,
+    "mfa_method": "none",
+    "console_without_mfa": true
+  }
+]
