@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iam-mfa-coverage-analyzer"
+version = "1.0.0"
+description = "Who can still log in with only a password?"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sajid Hussain Raza", email = "info@cyberlegends.org"}]
+requires-python = ">=3.9"
+keywords = ["iam", "mfa", "identity-security", "zero-trust", "python"]
+
+[project.scripts]
+iam-mfa-coverage-analyzer = "iam_mfa_coverage_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
